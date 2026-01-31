@@ -6,7 +6,12 @@ out/
 ### IntelliJ IDEA ###
 .idea/
 *.iml
-out/
+# Compiled output
+
+# IntelliJ IDEA files
+
+# Java compiled files
+*.class
 
 
 ### Eclipse ###
